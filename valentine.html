@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine's Day</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: linear-gradient(white, #ffcccb);
+            color: #333;
+        }
+        .hero {
+            text-align: center;
+            padding: 50px;
+        }
+        .buttons {
+            margin: 20px;
+        }
+        .button {
+            padding: 15px 25px;
+            margin: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            border: none;
+            border-radius: 5px;
+        }
+        .yes {
+            background-color: #ff4d4d;
+            color: white;
+        }
+        .no {
+            background-color: #ff8c8c;
+            color: white;
+        }
+        .checklist {
+            max-width: 600px;
+            margin: 20px auto;
+        }
+        .card {
+            display: flex;
+            justify-content: space-between;
+            margin: 15px 0;
+            padding: 15px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .photo-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin: 20px 0;
+        }
+        .photo {
+            width: 100%;
+            border-radius: 5px;
+            overflow: hidden;
+            height: 150px;
+        }
+        .envelope {
+            margin: 20px 0;
+            padding: 15px;
+            border: 2px solid #ff4d4d;
+            border-radius: 10px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="hero">
+        <h1>Happy Valentine's Day!</h1>
+        <div class="buttons">
+            <button class="button yes">Yes</button>
+            <button class="button no">No</button>
+        </div>
+        <div class="success" style="display:none;">🎉 Success! 🎉</div>
+        <script>
+            document.querySelector('.yes').onclick = function() {
+                document.querySelector('.success').style.display = 'block';
+                // Initiate confetti animation (dummy)
+                alert("Confetti Animation Triggered!");
+            };
+        </script>
+    </div>
+
+    <div class="checklist">
+        <h2>Virtual Date Ideas</h2>
+        <div class="card">
+            <span>1. Movie Night</span>
+            <input type="checkbox">
+        </div>
+        <div class="card">
+            <span>2. Online Cooking Class</span>
+            <input type="checkbox">
+        </div>
+        <div class="card">
+            <span>3. Virtual Museum Tour</span>
+            <input type="checkbox">
+        </div>
+    </div>
+
+    <div class="envelope">
+        <h3>Secret Note</h3>
+        <p>Read the note in your envelope!</p>
+    </div>
+
+    <div class="photo-grid">
+        <div class="photo"><img src="memory1.jpg" alt="Memory 1"></div>
+        <div class="photo"><img src="memory2.jpg" alt="Memory 2"></div>
+        <div class="photo"><img src="memory3.jpg" alt="Memory 3"></div>
+    </div>
+
+    <div class="card">
+        <h4>Things I Love About You:</h4>
+        <ul>
+            <li>Your smile</li>
+            <li>Your kindness</li>
+            <li>Your sense of humor</li>
+            <li>Your passion for life</li>
+        </ul>
+    </div>
+
+</body>
+</html>
